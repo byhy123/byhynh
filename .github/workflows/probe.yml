@@ -2,23 +2,19 @@ name: CI Probe
 on:
   workflow_dispatch:
 jobs:
-  ubuntu:
-    runs-on: ubuntu-latest
+  mac15intel:
+    runs-on: macos-15-intel
     steps:
-      - run: echo ubuntu ok
-  mac14:
-    runs-on: macos-14
+      - run: echo mac15intel ok
+  mac15large:
+    runs-on: macos-15-large
     steps:
-      - run: echo mac14 ok
+      - run: echo mac15large ok
+  mac14large:
+    runs-on: macos-14-large
+    steps:
+      - run: echo mac14large ok
   mac15:
     runs-on: macos-15
     steps:
       - run: echo mac15 ok
-  mac13:
-    runs-on: macos-13
-    steps:
-      - run: echo mac13 ok
-  maclatest:
-    runs-on: macos-latest
-    steps:
-      - run: echo maclatest ok
